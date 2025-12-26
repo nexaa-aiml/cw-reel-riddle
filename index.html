@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI-Kshetra</title>
+  <meta name="description"
+    content="Watch the video and test your knowledge with our interactive quiz featuring glassmorphism design." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="./logo.png">
+  <!-- <link
+      rel="preload"
+      href="../fonts/HelveticaNowText-Regular.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    /> -->
+</head>
+
+<body>
+  <!-- Background Ambient Effects -->
+  <div class="ambient-bg">
+    <div class="glow glow-top-left"></div>
+    <div class="glow glow-bottom-right"></div>
+    <div class="glow glow-center"></div>
+  </div>
+
+  <!-- Home Stage -->
+  <section id="home-stage" class="stage">
+    <div class="home-container animate-fade-in">
+      <header class="home-header">
+        <h1 class="gradient-text">CodeWarz</h1>
+        <h2 class="subtitle">Reel Riddle Round</h2>
+        <div class="header-actions">
+          <div class="badge">AI Kshetra</div>
+          <button id="reset-btn" class="icon-btn" title="Reset Progress" aria-label="Reset Progress">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path>
+              <path d="M3 3v5h5"></path>
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      <div class="sets-grid" id="sets-grid">
+        <!-- Sets will be injected here by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Video Stage -->
+  <section id="video-stage" class="stage hidden">
+    <div class="video-container">
+      <div class="video-info animate-slide-up">
+        <h2 class="gradient-text" id="video-title">Set Video</h2>
+        <p class="subtitle">
+          Watch carefully. The riddle awaits.
+        </p>
+      </div>
+      <div class="video-wrapper">
+        <video id="intro-video" playsinline>
+          <source src="" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quiz Stage -->
+  <section id="quiz-stage" class="stage hidden">
+    <div class="quiz-container">
+      <!-- Quiz Header -->
+      <div class="glass-card quiz-header animate-slide-up">
+        <div class="header-left">
+          <span class="question-label gradient-text">Reel Riddles</span>
+        </div>
+        <div class="header-right">
+          <div id="timer-box" class="glass-card timer-box">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"></circle>
+              <polyline points="12 6 12 12 16 14"></polyline>
+            </svg>
+            <span id="timer">00:15</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Question Area -->
+      <div class="question-area" id="questions-list">
+        <!-- Questions will be inserted by JS -->
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Thank You / Timeout Stage (Optional, or just redirect) -->
+  <!-- We will redirect to Home, but keeps this for potential intermission if needed -->
+
+  <script src="script.js"></script>
+</body>
+
+</html>
